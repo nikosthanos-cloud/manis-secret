@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom luxury styling */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #e5c378 0%, #c5a059 50%, #f4e2b0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border {
+  border-color: rgba(197, 160, 89, 0.3);
+}
